@@ -22,7 +22,7 @@ def main():
         sys.exit(10)
 
 
-    file_path = f"{os.environ['FISH_DIR']}/conf.d/dynamic_abbr.fish"
+    file_path = f"{os.environ['FISH_DIR']}/conf.d/_dynamic_abbr.fish"
     Path(file_path).touch(exist_ok=True) #Create file if not exists
     f = open(file_path, "r+")
     text = f.read()

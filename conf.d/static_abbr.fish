@@ -43,8 +43,9 @@ abbr -a -g efish nvim $__fish_config_dir/config.fish
 abbr -a -g estat 'nvim $__fish_config_dir/conf.d/static_abbr.fish'
 abbr -a -g eabbr 'nvim $__fish_config_dir/conf.d/static_abbr.fish'
 abbr -a -g sfish 'source $__fish_config_dir/config.fish; source $__fish_config_dir/conf.d/static_abbr.fish'
-abbr -a -g sabbr "python3 $__fish_config_dir/custom_scripts/_les_metadata.py; source $__fish_config_dir/conf.d/dynamic_abbr.fish"
+abbr -a -g sabbr "python3 $__fish_config_dir/custom_scripts/_les_metadata.py; source $__fish_config_dir/conf.d/_dynamic_abbr.fish"
 abbr -a -g vim nvim
+abbr -a -g vim-conf "/home/vegard/.config/nvim"
 abbr -a -g sact source .venv/bin/activate.fish
 abbr -a -g se sudoedit
 
